@@ -1,0 +1,5 @@
+component,science_run,template,spectrum_format,detector_response,nominal_evt_per_tonne_year,constraint,constraint_sigma_evt_per_tonne_year
+solar_neutrino_pp,sr0+sr1b,appendix/pp_fraction/solarnu_stepping_pp.csv,histogram,not_included,363.373437,free,
+solar_neutrino_non_pp,sr0+sr1b,appendix/pp_fraction/solarnu_stepping_non_pp.csv,histogram,not_included,74.330869,gaussian,1.947469
+solar_neutrino_pp_rrpa,sr0+sr1b,appendix/pp_fraction/solarnu_rrpa_pp.csv,histogram,not_included,285.679054,free,
+solar_neutrino_non_pp_rrpa,sr0+sr1b,appendix/pp_fraction/solarnu_rrpa_non_pp.csv,histogram,not_included,58.081105,gaussian,1.521725

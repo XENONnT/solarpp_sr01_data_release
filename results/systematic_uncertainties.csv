@@ -1,0 +1,11 @@
+source,relative_uncertainty_lower_percent,relative_uncertainty_upper_percent,note
+fiducial volume,9.7,10.0,non-rate systematic parameter
+efficiency,9.0,7.7,non-rate systematic parameter
+energy bias,2.9,4.1,non-rate systematic parameter
+energy resolution,1.3,1.4,non-rate systematic parameter
+214Pb correlated uncertainty,4.3,4.1,non-rate systematic parameter
+214Pb spectral shape,1.1,1.1,non-rate systematic parameter
+136Xe spectral shape,1.0,1.0,non-rate systematic parameter
+systematic uncertainty,14.0,14.0,"the above, combined in quadrature"
+profile-likelihood uncertainty,14.0,14.0,"statistical, plus the rate parameters"
+total,20.0,20.0,systematic and profile-likelihood combined

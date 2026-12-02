@@ -1,0 +1,22 @@
+component,science_run,template,spectrum_format,detector_response,nominal_evt_per_tonne_year,constraint,constraint_sigma_evt_per_tonne_year,bestfit_evt_per_tonne_year
+solar_neutrino,sr0+sr1b,main_result/templates/true_energy/solarnu_stepping.csv,histogram,not_included,438.283560,free,,636.428959
+xe136,sr0+sr1b,main_result/templates/true_energy/xe136_hsd.csv;main_result/templates/true_energy/xe136_ssd.csv,histogram,not_included,131718.319037,gaussian,4399.156020,129220.164844
+xe124_dec,sr0+sr1b,main_result/templates/lines/xe124_dec.csv,lines,not_included,300.979769,free,,381.968806
+pb214,sr0,main_result/templates/true_energy/pb214.csv,histogram,not_included,4286.405693,gaussian,210.299846,4283.510526
+pb212,sr0,main_result/templates/true_energy/pb212.csv,histogram,not_included,183.236049,gaussian,33.754009,183.257788
+kr85,sr0,main_result/templates/true_energy/kr85.csv,histogram,not_included,512.399348,gaussian,147.116308,512.477837
+xe133,sr0,main_result/templates/true_energy/xe133.csv,histogram,not_included,460.000000,free,,1078.183460
+kr83m,sr0,main_result/templates/lines/kr83m.csv,lines,not_included,80.000000,free,,109.059494
+materials,sr0,main_result/templates/with_response/materials_sr0.csv,histogram,already_included,306.363575,gaussian,77.509985,301.221601
+accidentals,sr0,main_result/templates/with_response/ac_sr0.csv,histogram,already_included,0.478955,gaussian,0.333333,0.493422
+pb214,sr1b,main_result/templates/true_energy/pb214.csv,histogram,not_included,2350.410048,gaussian,105.149923,2344.727261
+pb212,sr1b,main_result/templates/true_energy/pb212.csv,histogram,not_included,163.948044,gaussian,20.734606,163.540554
+kr85,sr1b,main_result/templates/true_energy/kr85.csv,histogram,not_included,1123.452666,gaussian,491.633988,958.901155
+xe133,sr1b,main_result/templates/true_energy/xe133.csv,histogram,not_included,38306.470000,free,,40309.673235
+kr83m,sr1b,main_result/templates/lines/kr83m.csv,lines,not_included,351.731245,free,,95.076469
+tritium_like,sr1b,main_result/templates/true_energy/tritium.csv,histogram,not_included,245.610000,free,,98.039790
+i125,sr1b,main_result/templates/lines/i125.csv,lines,not_included,33.488992,free,,3.646732
+materials,sr1b,main_result/templates/with_response/materials_sr1b.csv,histogram,already_included,217.922930,gaussian,26.760936,216.461343
+accidentals,sr1b,main_result/templates/with_response/ac_sr1b.csv,histogram,already_included,1.106863,gaussian,0.086957,1.115525
+c14,sr0,appendix/carbon14/c14.csv,histogram,not_included,32.650000,"free within [0, 65.3]",,65.299621
+c14,sr1b,appendix/carbon14/c14.csv,histogram,not_included,32.650000,"free within [0, 65.3]",,65.288321

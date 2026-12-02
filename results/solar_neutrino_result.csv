@@ -1,0 +1,4 @@
+variant,paper_section,signal_model,carbon14,solar_neutrino_rate_evt_per_tonne_year,rate_stat_upper,rate_stat_lower,rate_sys_upper,rate_sys_lower,rate_total_upper,rate_total_lower,solar_pp_flux_1e10_per_cm2_per_s,flux_total_upper,flux_total_lower,significance_sigma,deviation_from_borexino_sigma,goodness_of_fit_p_value
+main_result,Results and Discussion,FEA-stepping,not included,744.4,104.6,104.6,106.4,106.8,149.2,149.5,10.2,2.0,2.0,5.0,1.9,0.43
+rrpa,Appendix: solar neutrino result with the RRPA signal model,RRPA,not included,728.9,103.0,102.4,103.3,104.9,145.8,146.6,12.7,2.5,2.5,5.0,,
+carbon14,Appendix: inference result with carbon-14,FEA-stepping,"free within [0, 100] ppt of CO2",636.4,178.2,105.1,104.9,108.2,206.8,150.8,8.7,2.8,2.1,4.3,1.2,

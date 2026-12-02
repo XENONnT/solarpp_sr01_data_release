@@ -1,0 +1,15 @@
+science_run,group,parameter,value,description
+sr0,energy bias,A,0.01977,Bias amplitude: b(E) = A*arctan(k*E) + B
+sr0,energy bias,k,0.01707,Bias curvature [1/keV]
+sr0,energy bias,B,0,Bias offset
+sr0,energy resolution,sa,1.999,Skewness amplitude: alpha(E) = sa * E**(sp+1)
+sr0,energy resolution,sp,-1.256,Skewness exponent
+sr0,energy resolution,wa,0.372,Width term: w(E) = wa*sqrt(E) + wb*E [keV]
+sr0,energy resolution,wb,0.00436,Width linear term
+sr1b,energy bias,A,0.0173,Bias amplitude: b(E) = A*arctan(k*E) + B
+sr1b,energy bias,k,0.019,Bias curvature [1/keV]
+sr1b,energy bias,B,-0.0158,Bias offset
+sr1b,energy resolution,sa,3.61,Skewness amplitude: alpha(E) = sa * E**(sp+1)
+sr1b,energy resolution,sp,-1.382,Skewness exponent
+sr1b,energy resolution,wa,0.428,Width term: w(E) = wa*sqrt(E) + wb*E [keV]
+sr1b,energy resolution,wb,0.001782,Width linear term
